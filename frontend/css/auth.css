@@ -1,0 +1,49 @@
+/* 2-ISHTIROKCHI: FRONTEND */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.box {
+  background: white;
+  width: 360px;
+  max-width: 92%;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.box h2 { margin-bottom: 15px; color: #1f3a5f; }
+
+.box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.box button {
+  width: 100%;
+  padding: 11px;
+  background: #1f3a5f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.link { margin-top: 12px; font-size: 14px; text-align: center; }
+.link a { color: #1f3a5f; }
+
+#message { margin-bottom: 12px; font-size: 14px; }
+#message.error { color: #c0392b; }
+#message.success { color: #2e8b57; }

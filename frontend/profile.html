@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mening kitoblarim</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body>
+  <!-- 2-ISHTIROKCHI: FRONTEND - profil sahifasi -->
+  <header id="navbar" class="navbar"></header>
+
+  <section class="profile-head">
+    <div class="in">
+      <h1 id="hello">Salom</h1>
+      <p id="email"></p>
+    </div>
+  </section>
+
+  <div class="mini-stats">
+    <div class="mini"><strong id="nActive">0</strong><span>Hozir menda</span></div>
+    <div class="mini"><strong id="nDone">0</strong><span>Qaytarilgan</span></div>
+    <div class="mini"><strong id="nFav">0</strong><span>Sevimlilar</span></div>
+  </div>
+
+  <section class="panel"><h2>Hozir menda turgan kitoblar</h2><div id="active"></div></section>
+  <section class="panel"><h2>Sevimli kitoblar</h2><div id="favs"></div></section>
+  <section class="panel"><h2>Oldin olgan kitoblarim</h2><div id="history"></div></section>
+
+  <footer class="site-footer">Universitet kutubxonasi. Jamoaviy loyiha.</footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

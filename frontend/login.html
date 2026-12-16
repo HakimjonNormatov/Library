@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kirish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body>
+  <!-- 2-ISHTIROKCHI: FRONTEND - kirish sahifasi -->
+  <main class="auth">
+    <aside class="auth-side">
+      <a class="logo light" href="index.html"><span class="logo-mark">UK</span><span>Universitet kutubxonasi</span></a>
+      <div>
+        <h1>Javondagi kitob sizni kutyapti</h1>
+        <ul>
+          <li>Kitobni online band qiling</li>
+          <li>Sharh qoldiring va baho bering</li>
+          <li>Sevimli kitoblaringizni saqlang</li>
+        </ul>
+      </div>
+      <small>Hisobingiz bo'lsa, kirib davom eting.</small>
+    </aside>
+
+    <section class="auth-form">
+      <div class="box">
+        <h2>Kirish</h2>
+        <p id="message"></p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="ism@pochta.uz" autocomplete="email">
+        <label for="password">Parol</label>
+        <input type="password" id="password" placeholder="Parolingiz" autocomplete="current-password">
+        <button class="btn" id="loginBtn">Kirish</button>
+
+        <div class="link">Hisobingiz yo'qmi? <a href="register.html">Ro'yxatdan o'ting</a></div>
+        <div class="link"><a href="index.html">Bosh sahifaga qaytish</a></div>
+        <div class="demo">Sinab ko'rish uchun: aziza@demo.uz, parol: demo123</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

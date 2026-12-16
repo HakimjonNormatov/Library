@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ro'yxatdan o'tish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body>
+  <!-- 2-ISHTIROKCHI: FRONTEND - ro'yxatdan o'tish sahifasi -->
+  <main class="auth">
+    <aside class="auth-side">
+      <a class="logo light" href="index.html"><span class="logo-mark">UK</span><span>Universitet kutubxonasi</span></a>
+      <div>
+        <h1>Kutubxona hisobini oching</h1>
+        <ul>
+          <li>Bir vaqtda 3 tagacha kitob band qiling</li>
+          <li>Qaytarish muddatini profilingizda kuzating</li>
+          <li>Kitoblarga yulduzcha bilan baho bering</li>
+        </ul>
+      </div>
+      <small>Ro'yxatdan o'tish bir daqiqa oladi.</small>
+    </aside>
+
+    <section class="auth-form">
+      <div class="box">
+        <h2>Ro'yxatdan o'tish</h2>
+        <p id="message"></p>
+
+        <label for="full_name">Ism familiya</label>
+        <input type="text" id="full_name" placeholder="Aziza Karimova" autocomplete="name">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="ism@pochta.uz" autocomplete="email">
+        <label for="password">Parol</label>
+        <input type="password" id="password" placeholder="Kamida 6 ta belgi" autocomplete="new-password">
+        <button class="btn" id="registerBtn">Ro'yxatdan o'tish</button>
+
+        <div class="link">Hisobingiz bormi? <a href="login.html">Kirish</a></div>
+        <div class="link"><a href="index.html">Bosh sahifaga qaytish</a></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
